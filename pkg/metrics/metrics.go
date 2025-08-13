@@ -138,7 +138,7 @@ func (c *Collector) StartMetricCollector(ctx context.Context) {
 		case req := <-c.ReqChan:
 			switch req.status {
 			case SUCCESS:
-				fmt.Println(req.status)
+				fmt.Println("success hit")
 				AddOperationSuccessMetrics(req.metric.OpName, req.endTime)
 			case FAILURE:
 				AddOperationFailureMetrics(req.metric.OpName, req.endTime)
