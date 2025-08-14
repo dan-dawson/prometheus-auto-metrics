@@ -25,7 +25,7 @@ var OperationFailedCounter = prometheus.NewCounterVec(prometheus.CounterOpts{
 }, []string{OperationNameLabel})
 
 var OperationLatencyHistogram = prometheus.NewHistogramVec(prometheus.HistogramOpts{
-	Name:    "operation_method_duration_seconds",
+	Name:    "operation_duration_seconds",
 	Help:    "measure of the latency for operations",
 	Buckets: []float64{0.005, 0.01, 0.025, 0.05, 0.1, 0.25, 0.5, 1, 2.5, 5, 10, 15, 20, 25, 30},
 }, []string{OperationNameLabel, ExitStatusLabel})
